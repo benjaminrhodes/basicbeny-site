@@ -17,7 +17,7 @@ Prices are in US dollars.
 
 ## Tools
 
-- [Biggi Bap FX Rack](https://basicbeny.gumroad.com/l/wukifxrack): Free Ableton audio effect rack. Native devices, Live 12 Suite. Pay what you want.
+- [Wuki Biggi Bap FX Rack](https://basicbeny.gumroad.com/l/wukifxrack): Free Ableton audio effect rack. Native devices, Live 12 Suite. Pay what you want.
 - [MixCheck](https://basicbeny.com/mixcheck/): Free. The file stays in the browser tab. It is a meter read, not a master.
 
 ## About
