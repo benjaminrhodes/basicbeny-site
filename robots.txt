@@ -1,0 +1,32 @@
+# Site policy for basicbeny.com.
+# Search and AI answer crawlers may read the public pages.
+# This file does not grant permission to train models.
+# Cloudflare may prepend its own managed block. If that block disagrees
+# with the groups below, the Cloudflare AI Crawl Control setting is what
+# changes the live file. See the pull request notes.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Answer and search crawlers. Named here so a later wildcard block
+# does not quietly opt the site out of AI answers.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+Sitemap: https://basicbeny.com/sitemap.xml
