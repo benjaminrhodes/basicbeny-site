@@ -17,7 +17,7 @@ Styles named on the site: drum and bass, neuro, rollers, dancefloor, jump-up, li
 
 ## Pages
 
-- [Homepage](https://basicbeny.com/index.md): Who Basic Beny is, the four sessions with prices, and the free rack.
+- [Homepage](https://basicbeny.com/index.md): Who Basic Beny is, the four sessions with prices, the free rack, and direct answers on cost, styles, booking, and MixCheck.
 - [MixCheck](https://basicbeny.com/mixcheck/index.md): What the free in-browser mix read measures, what it refuses to judge, and which session a read points at.
 
 ## Booking
