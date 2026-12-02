@@ -13,7 +13,7 @@ Prices are in US dollars.
 - [Quick Fix](https://cal.com/rhodes-resonance/30min): 30 minutes, $40. Single track focus, quick adjustments, real-time feedback.
 - [Standard](https://cal.com/rhodes-resonance/60min): 1 hour, $75. Full track master, mix consultation, revision included.
 - [Deep Dive](https://cal.com/rhodes-resonance/90minute): 1.5 hours, $150. Detailed mastering, mix breakdown, multiple formats.
-- [Full Project](https://cal.com/rhodes-resonance/full-project): EP or album, from $400, priced by song count. Cohesive sound, unlimited revisions.
+- [Full Project](https://cal.com/rhodes-resonance/full-project): EP or album, from $400, priced by song count. Cohesive sound, up to 2 rounds of revisions per track within 14 days.
 
 ## Tools
 
