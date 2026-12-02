@@ -3,13 +3,104 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MixCheck | Basic Beny</title>
-  <meta name="description" content="A free in-browser read of a stereo mix for DnB, liquid, jump up, dancefloor, and breaks. Loudness, true peak, width, and balance. Then one way to book Beny.">
+  <title>MixCheck | Free DnB Mix Read | Basic Beny</title>
+  <meta name="description" content="Free in-browser mix read for DnB, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat. Loudness, true peak, width, and balance. File stays in the tab.">
   <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://basicbeny.com/mixcheck/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="text/markdown" href="/mixcheck/index.md" title="Markdown version">
+  <link rel="describedby" href="/llms.txt">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Basic Beny">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://basicbeny.com/mixcheck/">
+  <meta property="og:title" content="MixCheck | Free DnB Mix Read | Basic Beny">
+  <meta property="og:description" content="Free in-browser mix read for DnB, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat. Loudness, true peak, width, and balance. File stays in the tab.">
+  <meta property="og:image" content="https://basicbeny.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Basic Beny. Drum and bass track feedback and mix/master sessions. Rhodes Resonance LLC, Dallas, TX.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MixCheck | Free DnB Mix Read | Basic Beny">
+  <meta name="twitter:description" content="Free in-browser mix read for DnB, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat. Loudness, true peak, width, and balance. File stays in the tab.">
+  <meta name="twitter:image" content="https://basicbeny.com/images/og.jpg">
+  <meta name="twitter:image:alt" content="Basic Beny. Drum and bass track feedback and mix/master sessions. Rhodes Resonance LLC, Dallas, TX.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://basicbeny.com/#rhodes-resonance",
+        "name": "Rhodes Resonance LLC",
+        "url": "https://basicbeny.com/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://basicbeny.com/#website",
+        "url": "https://basicbeny.com/",
+        "name": "Basic Beny",
+        "publisher": { "@id": "https://basicbeny.com/#rhodes-resonance" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://basicbeny.com/mixcheck/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Basic Beny",
+            "item": "https://basicbeny.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "MixCheck",
+            "item": "https://basicbeny.com/mixcheck/"
+          }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://basicbeny.com/mixcheck/#app",
+        "name": "MixCheck",
+        "url": "https://basicbeny.com/mixcheck/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "browserRequirements": "Requires a browser. The audio file is read locally and is not uploaded.",
+        "isAccessibleForFree": true,
+        "description": "Free in-browser mix read for DnB, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat. Loudness, true peak, width, and balance. File stays in the tab.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://basicbeny.com/mixcheck/"
+        },
+        "provider": { "@id": "https://basicbeny.com/#rhodes-resonance" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://basicbeny.com/mixcheck/#webpage",
+        "url": "https://basicbeny.com/mixcheck/",
+        "name": "MixCheck | Free DnB Mix Read | Basic Beny",
+        "description": "Free in-browser mix read for DnB, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat. Loudness, true peak, width, and balance. File stays in the tab.",
+        "isPartOf": { "@id": "https://basicbeny.com/#website" },
+        "breadcrumb": { "@id": "https://basicbeny.com/mixcheck/#breadcrumb" },
+        "mainEntity": { "@id": "https://basicbeny.com/mixcheck/#app" },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-mixcheck">
   <canvas id="matrix-bg"></canvas>

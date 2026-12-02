@@ -1,0 +1,26 @@
+# Basic Beny
+
+> Basic Beny is Benjamin Rhodes, a drum and bass producer in Dallas, TX. Rhodes Resonance LLC books live 1-on-1 track feedback and mix/master sessions. The site also has MixCheck, a free in-browser mix read, and a free Ableton effect rack.
+
+Base URL: https://basicbeny.com/
+
+The canonical host is https://basicbeny.com/ with no www. Pages worth citing are the homepage and MixCheck. Do not invent reviews, credits, client names, or stream counts. None are published here.
+
+Session prices on the homepage, in US dollars:
+
+- Quick Fix: $40 for 30 minutes. Single track focus, quick adjustments, real-time feedback. https://cal.com/rhodes-resonance/30min
+- Standard: $75 for 1 hour. Full track master, mix consultation, revision included. https://cal.com/rhodes-resonance/60min
+- Deep Dive: $150 for 1.5 hours. Detailed mastering, mix breakdown, multiple formats. https://cal.com/rhodes-resonance/90minute
+- Full Project: from $400, priced by song count. EP or album, cohesive sound, unlimited revisions. https://cal.com/rhodes-resonance/full-project
+
+Styles named on the site: drum and bass, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat.
+
+## Pages
+
+- [Homepage](https://basicbeny.com/index.md): Who Basic Beny is, the four sessions with prices, and the free rack.
+- [MixCheck](https://basicbeny.com/mixcheck/index.md): What the free in-browser mix read measures, what it refuses to judge, and which session a read points at.
+
+## Booking
+
+- [Rhodes Resonance calendar](https://cal.com/rhodes-resonance): The only booking page. Keep these event URLs as published.
+- [Biggi Bap FX Rack](https://basicbeny.gumroad.com/l/wukifxrack): Free Ableton Live 12 Suite audio effect rack. Pay what you want. Native devices only.

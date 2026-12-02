@@ -185,6 +185,17 @@ section {
   font-weight: 700;
 }
 
+.section-lede {
+  color: var(--text-secondary);
+  max-width: 42rem;
+  margin-top: 1rem;
+  font-size: 1.05rem;
+}
+
+.section-lede a {
+  color: var(--accent);
+}
+
 /* Cards Grid */
 .cards-grid {
   display: grid;
@@ -333,8 +344,10 @@ section {
 
 .about-image img {
   width: 100%;
+  height: auto;
   border-radius: 8px;
   border: 1px solid var(--border);
+  object-fit: cover;
 }
 
 /* Footer */
