@@ -28,7 +28,7 @@ Prices are in US dollars.
 - Do you master jump-up, neuro, and other drum and bass styles? Yes. Sessions cover drum and bass, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat.
 - How do I book an online DnB mix feedback session? Use the calendar link on the tier that fits the track. Quick Fix, Standard, Deep Dive, and Full Project are booked separately.
 - What is MixCheck? A free in-browser read of a stereo mix for those same styles. The file stays in the tab. It does not master the file, and there is nothing to download.
-- Is the Ableton rack free? The Biggi Bap FX Rack is free. Pay what you want. It is native Ableton devices and needs Live 12 Suite.
+- Is the Ableton rack free? The Wuki Biggi Bap FX Rack is free. Pay what you want. It is native Ableton devices and needs Live 12 Suite.
 
 ## About
 
