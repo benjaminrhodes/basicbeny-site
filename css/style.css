@@ -196,6 +196,32 @@ section {
   color: var(--accent);
 }
 
+.faq-list {
+  display: grid;
+  gap: 1rem;
+  max-width: 760px;
+}
+
+.faq-list article {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+}
+
+.faq-list h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+
+.faq-list p {
+  color: var(--text-secondary);
+}
+
+.faq-list a {
+  color: var(--accent);
+}
+
 /* Cards Grid */
 .cards-grid {
   display: grid;
