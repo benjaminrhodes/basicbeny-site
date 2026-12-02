@@ -32,6 +32,6 @@ Prices are in US dollars.
 
 ## About
 
-Basic Beny is based in Dallas, TX. When he is not behind the decks or in the studio, he works in cybersecurity. Music on [SoundCloud](https://soundcloud.com/basicbeny).
+Basic Beny is based in Dallas, TX. When he is not behind the decks or in the studio, he works in cybersecurity. Music on [SoundCloud](https://soundcloud.com/basicbeny), [Instagram](https://www.instagram.com/basic_beny), and [YouTube](https://www.youtube.com/@basic_beny).
 
 No client list, credits, ratings, or stream counts are published on this site.
