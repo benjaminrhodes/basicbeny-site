@@ -24,7 +24,7 @@ Prices are in US dollars.
 
 - Who is Basic Beny? Benjamin Rhodes, a drum and bass producer based in Dallas, TX. Sessions run through Rhodes Resonance LLC.
 - What does a drum and bass mixing and mastering session cost? Quick Fix is $40 for 30 minutes. Standard is $75 for 1 hour. Deep Dive is $150 for 1.5 hours. Full Project starts at $400 and is priced by song count.
-- What does each session include? Quick Fix is one track, quick adjustments, and real-time feedback. Standard is a full track master, a mix consultation, and a revision. Deep Dive is detailed mastering, a mix breakdown, and multiple formats. Full Project is an EP or album with a cohesive sound and unlimited revisions.
+- What does each session include? Quick Fix is one track, quick adjustments, and real-time feedback. Standard is a full track master, a mix consultation, and a revision. Deep Dive is detailed mastering, a mix breakdown, and multiple formats. Full Project is an EP or album with a cohesive sound and up to 2 rounds of revisions per track within 14 days.
 - Do you master jump-up, neuro, and other drum and bass styles? Yes. Sessions cover drum and bass, neuro, rollers, dancefloor, jump-up, liquid, and breakbeat.
 - How do I book an online DnB mix feedback session? Use the calendar link on the tier that fits the track. Quick Fix, Standard, Deep Dive, and Full Project are booked separately.
 - What is MixCheck? A free in-browser read of a stereo mix for those same styles. The file stays in the tab. It does not master the file, and there is nothing to download.
